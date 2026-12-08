@@ -1,0 +1,22 @@
+Reference,Component,Part_Number,Package,Quantity,Status
+U1,Microcontroller,STM32F405RGT6,LQFP-64,1,Selected
+U2,IMU,ICM-42688-P,LGA-14,1,Selected
+U3,Barometer,BMP280,LGA-8,1,Selected
+U4,SPI Flash,W25Q128JV,SOIC-8,1,Proposed
+U5,LDO Regulator,AP2112K-3.3,SOT-23-5,1,Proposed
+U6,USB ESD Protection,USBLC6-2SC6,SOT-23-6,1,Proposed
+Y1,Crystal,8MHz,3225,1,Proposed
+C_TBD,Decoupling Capacitor,100nF,0603,TBD,Preliminary
+C_TBD,VCAP Capacitor,2.2uF,TBD,2,Preliminary
+C_TBD,Filter Capacitor,1uF,TBD,TBD,Preliminary
+C_TBD,Bulk Capacitor,10uF,TBD,TBD,Preliminary
+C_TBD,Crystal Load Capacitor,TBD,0603,2,Pending
+R_TBD,Pull Resistor,10k,0603,TBD,Preliminary
+R_TBD,I2C Pull-up,4.7k,0603,2,Preliminary
+R_TBD,LED Resistor,330R,0603,1,Preliminary
+R_TBD,USB CC Resistor,5.1k,0603,2,Preliminary
+D1,Status LED,Green,0603,1,Proposed
+J1,USB Connector,USB-C,TBD,1,Proposed
+J_TBD,External Connector,JST-SH,TBD,TBD,Pending
+TP_TBD,Programming Test Pads,SWD,TestPad,TBD,Pending
+PCB1,Printed Circuit Board,FR4,36x36mm-4Layer,1,Proposed
